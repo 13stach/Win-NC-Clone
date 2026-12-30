@@ -1,6 +1,7 @@
 # Win NC Clone
 
 Dwupanelowy menedżer plików z interfejsem okienkowym, wzorowany na programie Norton Commander i napisany w Pythonie.
+Czynnie wspomagany przez AI
 Projekt ma charakter **edukacyjny**: pokazuje możliwości języka Python. Kod zawiera komentarze po polsku.
 
 ![Win NC Clone - widok programu z oknem pomocy](docs/images/win_nc_clone.png)
